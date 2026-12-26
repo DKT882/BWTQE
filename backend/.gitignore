@@ -1,0 +1,118 @@
+# ==================== PYTHON CACHE ====================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# ==================== VIRTUAL ENVIRONMENT ====================
+
+.venv/
+venv/
+env/
+ENV/
+virtualenv/
+.conda/
+
+# ==================== PYTHON BUILD ====================
+
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+wheels/
+pip-wheel-metadata/
+
+# ==================== ENVIRONMENT ====================
+
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# ==================== SECURITY ====================
+
+secrets/
+credentials/
+credentials.json
+serviceAccountKey.json
+firebase-adminsdk*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ==================== DATABASE ====================
+
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+postgres_data/
+postgresql_data/
+pgdata/
+
+# ==================== REDIS ====================
+
+redis_data/
+dump.rdb
+appendonly.aof
+appendonlydir/
+
+# ==================== TESTING ====================
+
+.pytest_cache/
+.coverage
+.coverage.*
+coverage/
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+test-results/
+coverage.xml
+pytest-report.xml
+
+# ==================== CODE QUALITY ====================
+
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+.dmypy.json
+
+# ==================== USER UPLOADS ====================
+
+uploads/
+media_uploads/
+private_uploads/
+downloads/
+generated_reports/
+
+# ==================== LOGS ====================
+
+logs/
+*.log
+*.pid
+
+# ==================== TEMPORARY FILES ====================
+
+tmp/
+temp/
+.cache/
+*.tmp
+*.bak
+
+# ==================== IDE ====================
+
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# ==================== OPERATING SYSTEM ====================
+
+.DS_Store
+Thumbs.db

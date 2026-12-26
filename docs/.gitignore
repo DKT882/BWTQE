@@ -1,0 +1,40 @@
+# ==================== GENERATED DOCUMENTATION ====================
+
+_site/
+site/
+build/
+dist/
+generated/
+exports/
+
+# ==================== DOCUMENTATION CACHE ====================
+
+.cache/
+.mkdocs_cache/
+.docusaurus/
+
+# ==================== PRIVATE DOCUMENTATION ====================
+
+private/
+confidential/
+internal-secrets/
+credentials/
+
+# ==================== TEMPORARY FILES ====================
+
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# ==================== OFFICE TEMPORARY FILES ====================
+
+~$*
+.~lock.*
+
+# ==================== OPERATING SYSTEM ====================
+
+.DS_Store
+Thumbs.db

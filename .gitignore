@@ -1,0 +1,73 @@
+# ==================== ENVIRONMENT ====================
+
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# ==================== SECRETS ====================
+
+secrets/
+credentials/
+credentials.json
+serviceAccountKey.json
+firebase-adminsdk*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ==================== IDE ====================
+
+.vscode/
+.idea/
+.history/
+*.sublime-project
+*.sublime-workspace
+
+# ==================== OPERATING SYSTEM ====================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ==================== LOGS ====================
+
+logs/
+*.log
+*.log.*
+
+# ==================== TEMPORARY FILES ====================
+
+temp/
+tmp/
+.cache/
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# ==================== DATABASE BACKUPS ====================
+
+*.dump
+*.backup
+*.sqlite
+*.sqlite3
+*.db
+
+# ==================== TESTING ====================
+
+coverage/
+.coverage
+.coverage.*
+htmlcov/
+test-results/
+playwright-report/
+
+# ==================== AI TOOLS ====================
+
+.cursor/
+.claude/
+.windsurf/
+.aider*

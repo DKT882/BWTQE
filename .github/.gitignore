@@ -1,0 +1,42 @@
+# ==================== LOCAL CI/CD CONFIGURATION ====================
+
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+.actrc
+.secrets
+.vars
+.input
+.act/
+
+# ==================== SECRETS ====================
+
+secrets/
+credentials/
+*.pem
+*.key
+
+# ==================== LOCAL WORKFLOW OVERRIDES ====================
+
+workflows/*.local.yml
+workflows/*.local.yaml
+
+# ==================== GENERATED ARTIFACTS ====================
+
+artifacts/
+reports/
+coverage/
+test-results/
+
+# ==================== LOGS ====================
+
+logs/
+*.log
+
+# ==================== TEMPORARY FILES ====================
+
+tmp/
+temp/
+.cache/

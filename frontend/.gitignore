@@ -1,0 +1,83 @@
+# ==================== DEPENDENCIES ====================
+
+node_modules/
+.pnp/
+.pnp.js
+.pnpm-store/
+
+# ==================== BUILD OUTPUT ====================
+
+dist/
+dist-ssr/
+build/
+out/
+.next/
+.vercel/
+.netlify/
+
+# ==================== VITE ====================
+
+.vite/
+.vite-temp/
+*.local
+vite.config.*.timestamp-*
+
+# ==================== TYPESCRIPT ====================
+
+*.tsbuildinfo
+
+# ==================== ENVIRONMENT ====================
+
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# ==================== LOGS ====================
+
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==================== TESTING ====================
+
+coverage/
+.nyc_output/
+.vitest/
+test-results/
+playwright-report/
+playwright/.cache/
+playwright/.auth/
+blob-report/
+
+# ==================== FIREBASE ====================
+
+.firebase/
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+serviceAccountKey.json
+firebase-adminsdk*.json
+
+# ==================== CACHE ====================
+
+.cache/
+.eslintcache
+.stylelintcache
+.turbo/
+
+# ==================== EDITOR ====================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==================== OPERATING SYSTEM ====================
+
+.DS_Store
+Thumbs.db

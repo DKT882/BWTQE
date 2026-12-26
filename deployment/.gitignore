@@ -1,0 +1,73 @@
+# ==================== ENVIRONMENT ====================
+
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# ==================== DOCKER ====================
+
+docker-compose.override.yml
+docker-compose.local.yml
+compose.override.yaml
+.docker/
+docker-data/
+volumes/
+
+# ==================== DATABASE VOLUMES ====================
+
+postgres_data/
+postgresql_data/
+pgdata/
+redis_data/
+database_data/
+
+# ==================== REDIS ====================
+
+dump.rdb
+appendonly.aof
+appendonlydir/
+
+# ==================== NGINX ====================
+
+nginx/logs/
+nginx/cache/
+nginx/ssl/
+nginx/certs/
+nginx/temp/
+
+# ==================== SSL CERTIFICATES ====================
+
+certs/
+certificates/
+letsencrypt/
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# ==================== SECRETS ====================
+
+secrets/
+credentials/
+serviceAccountKey.json
+firebase-adminsdk*.json
+
+# ==================== BACKUPS ====================
+
+backups/
+*.dump
+*.backup
+
+# ==================== LOGS ====================
+
+logs/
+*.log
+*.pid
+
+# ==================== TEMPORARY FILES ====================
+
+tmp/
+temp/
+.cache/
